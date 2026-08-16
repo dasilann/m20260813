@@ -1,0 +1,56 @@
+
+
+:root {
+  --header-height: 64px;
+}
+
+.hamburger {
+  direction: ltr;
+  background-color: transparent;
+  box-sizing: border-box;
+  padding: 0;
+  text-align: center;
+  position: relative;
+  width: auto;
+  height: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 0;
+}
+
+.hamburgerImg {
+  width: 32px;
+  height: 32px;
+  cursor: pointer;
+}
+
+.hamburgerMenu {
+  display: none;
+  position: absolute;
+  top: calc(100% + 4px);
+  right: 0;
+  min-width: 140px;
+  background: white;
+  border: 1px solid #ccc;
+  padding: 0;
+  z-index: 1001;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.12);
+}
+
+.hamburgerMenu ol {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.hamburgerMenu li {
+  padding: 8px 12px;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.hamburgerMenuOpen {
+  display: block;
+}
+

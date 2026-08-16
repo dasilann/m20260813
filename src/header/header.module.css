@@ -1,0 +1,88 @@
+
+
+:root {
+  --header-height: 64px;
+}
+
+.HeaderClass {
+  direction: rtl;
+  background-color: rgb(225, 222, 222);
+  box-sizing: border-box;
+  padding: 0 16px;
+  text-align: center;
+  top: 0;
+  left: 0;
+  right: 0;
+  width: 100%;
+  height: var(--header-height);
+  border-bottom: 1px solid var(--border);
+  position: fixed;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.headerContent {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 1;
+}
+
+.hamburgerWrap {
+  display: flex;
+  align-items: center;
+  margin-left: 0;
+  margin-right: auto;
+}
+
+/* Push page content below the fixed header */
+#center {
+  padding-top: var(--header-height);
+}
+
+#my-logos {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+
+.pheader{
+  font-size: 1.2rem;
+  font-weight: bold;
+  margin: 0;
+  padding: 0 8px;
+  line-height: 1;
+  border: 1px solid #ccc;
+}
+.header-button {
+  background: #ffffff;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  color: #333;
+  cursor: pointer;
+  font-size: 0.9rem;
+  padding: 6px 12px;
+}
+
+.header-button:hover {
+  background: #f0f0f0;
+}
+
+.aboutimg {
+  width: 50px;
+  height: 50px;
+  border-radius: 100%;
+}
+
+.customerimg {
+  padding: 2px 6px;
+  width: 100px;
+  height: 50px;
+}
+.kuku{
+  background-color: rgb(49, 11, 137);
+}

@@ -1,0 +1,97 @@
+
+h1 {
+  text-align: center;
+  margin: 0 0 16px;
+}
+
+:root {
+  --header-height: 64px;
+}
+
+.eisparmsClass {
+  direction: rtl;
+  background-color :rgb(248, 251, 254);
+  box-sizing: border-box;
+  padding: 0 16px;
+  text-align: center;
+  top: 0;
+  left: 0;
+  right: 0;
+  
+  border-bottom: 1px solid var(--border);
+ 
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.eisparmsClass input,
+.eisparmsClass .select {
+  display: inline-flex;
+  align-items: center;
+}
+
+.headerContent {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 1;
+}
+
+
+/* Push page content below the fixed header */
+#center {
+  padding-top: var(--header-height);
+}
+
+
+.pheader{
+  font-size: 1.2rem;
+  font-weight: bold;
+  margin: 0;
+  padding: 0 0px;
+  line-height: 1;
+  border: 1px solid #ccc;
+}
+
+.select {
+  width: 180px;
+}
+
+.select :global(.react-select__control) {
+  background-color: #c9d4df;
+  border: none;
+  border-radius: 6px;
+  height: 15px;
+  box-shadow: none;
+}
+
+.select :global(.react-select__control:hover) {
+  border-color: transparent;
+}
+
+.select :global(.react-select__menu) {
+  background-color: #212529;
+  border-radius: 6px;
+}
+
+.select :global(.react-select__option) {
+  color: #fff;
+}
+
+.select :global(.react-select__option--is-selected) {
+  background-color: #a0a0a0;
+  color: #4bb73f;
+}
+
+.select :global(.react-select__single-value) {
+  color: #fff;
+}
+
+.select :global(.react-select__placeholder) {
+  color: #555;
+}
+
+

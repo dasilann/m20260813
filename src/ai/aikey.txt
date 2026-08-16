@@ -1,0 +1,3 @@
+AQ.Ab8RN6Jw_XQxcnk8PvzICllWoKu6CkZAQ95jnSiX1TVETgjywQ
+
+npm install @google/generative-ai

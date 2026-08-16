@@ -1,0 +1,113 @@
+.h1 {
+  text-align: center;
+  margin: 0 0 16px;
+}
+
+#h1i {
+  text-align: center;
+}
+
+
+.abouttitle {
+  margin: 0 0 16px;
+}
+
+.aboutcontainer {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.aboutlink {
+  color: #1a73e8;
+  text-decoration: none;
+}
+
+.aboutcard {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 12px;
+  border: 1px solid #000;
+  border-radius: 8px;
+}
+
+.abouttext {
+  margin: 0;
+}
+
+.about__image {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.aboutContainer {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+}
+
+.heading {
+  width: 100%;
+  text-align: center;
+}
+
+
+.roundedImage {
+  position: relative;
+  width: 190px;
+  height: 190px;
+  overflow: hidden;
+  border-radius: 50%;
+}
+
+.roundedImage img,
+.regularImg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+  filter: brightness(1.15) saturate(1);
+}
+
+.aboutp {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  margin: 0;
+  color: black;
+  font-weight: 800;
+  background-color: rgba(255, 255, 255, 0.5);
+}
+
+.imgText {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: black;
+  font-weight: 800;
+  padding: 0;
+  font-size: 2rem;
+  background-color: rgba(255, 255, 255, 0.5);
+}
+
+.img{
+  width: 200;
+  height: 200px;
+  }

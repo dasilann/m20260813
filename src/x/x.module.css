@@ -1,0 +1,10 @@
+.x{
+    background-color: red;
+    width: 40px;
+    height: 40px;
+}
+imgx{
+    height: 30px;  
+    width: 30px;
+    object-fit: fill;
+}
